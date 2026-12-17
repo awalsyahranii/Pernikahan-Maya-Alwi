@@ -12,9 +12,9 @@
     <meta property="og:type" content="article">
     <meta property="og:title" content="Kirim Undangan - Maya &amp; Alwi">
     <meta property="og:description" content="Dashboard Kirim Undangan Pernikahan Maya &amp; Alwi.">
-    <meta property="og:image" content="https://wedding-maya-alwi.vercel.app/assets/images/og-preview.jpg">
-    <meta property="og:image:width" content="1068">
-    <meta property="og:image:height" content="1600">
+    <meta property="og:image" content="https://wedding-maya-alwi.vercel.app/assets/images/og-preview.jpg?v=2">
+    <meta property="og:image:width" content="750">
+    <meta property="og:image:height" content="1000">
     <meta property="og:image:type" content="image/jpeg">
 
     <!-- Google Fonts -->
@@ -566,6 +566,40 @@
             </p>
         </header>
 
+        <!-- Video Tutorial & Panduan Langkah-Langkah -->
+        <div class="card" id="tutorialCard">
+            <h2 class="card-title">
+                <i class="fa-solid fa-circle-play"></i> Video Tutorial &amp; Langkah Mengundang
+            </h2>
+            <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 14px; line-height: 1.55;">
+                Tonton panduan singkat beserta suara di bawah ini untuk melihat cara membuat dan mengirim link undangan ke WhatsApp tamu:
+            </p>
+            <div style="border-radius: 14px; overflow: hidden; border: 2px solid #b8dad4; background: #072e29; box-shadow: 0 8px 24px rgba(7, 46, 41, 0.14); margin-bottom: 18px;">
+                <video controls preload="metadata" playsinline style="width: 100%; display: block; max-height: 440px;">
+                    <source src="../assets/video/tutorial-kirim-undangan.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung pemutar video HTML5.
+                </video>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;">
+                <div style="background: #eef7f5; border: 1px solid #cde5e1; border-radius: 10px; padding: 12px 14px; font-size: 0.83rem; color: #072e29;">
+                    <strong>1. Tulis Nama Tamu</strong><br>
+                    <span style="color: #475569;">Ketik nama tamu (1 nama per baris, pisahkan dengan <strong>Enter</strong>).</span>
+                </div>
+                <div style="background: #eef7f5; border: 1px solid #cde5e1; border-radius: 10px; padding: 12px 14px; font-size: 0.83rem; color: #072e29;">
+                    <strong>2. Pilih Template Pesan</strong><br>
+                    <span style="color: #475569;">Pilih gaya Islami, Formal, atau Santai &amp; sesuaikan jika perlu.</span>
+                </div>
+                <div style="background: #eef7f5; border: 1px solid #cde5e1; border-radius: 10px; padding: 12px 14px; font-size: 0.83rem; color: #072e29;">
+                    <strong>3. Klik Generate</strong><br>
+                    <span style="color: #475569;">Tekan <strong>Generate Daftar Undangan</strong> untuk membuat link otomatis.</span>
+                </div>
+                <div style="background: #eef7f5; border: 1px solid #cde5e1; border-radius: 10px; padding: 12px 14px; font-size: 0.83rem; color: #072e29;">
+                    <strong>4. Kirim via WhatsApp</strong><br>
+                    <span style="color: #475569;">Klik <strong>Kirim WA</strong>, tunggu 1–2 detik agar foto muncul, lalu kirim.</span>
+                </div>
+            </div>
+        </div>
+
         <!-- Form Generator -->
         <div class="card">
             <h2 class="card-title">
@@ -662,7 +696,7 @@
         <footer class="generator-footer">
             <p>Designed with love for our special day by <strong>KisahSAH</strong></p>
             <p style="margin-top: 6px;">
-                <a href="index.html" target="_blank"><i class="fa-solid fa-globe"></i> Buka Website Undangan Utama Maya &amp; Alwi</a>
+                <a href="https://wedding-maya-alwi.vercel.app/" target="_blank"><i class="fa-solid fa-globe"></i> Buka Website Undangan Utama Maya &amp; Alwi</a>
             </p>
         </footer>
 
@@ -740,11 +774,19 @@ Kehadiran dan doa restumu sangat berarti buat kami. Sampai jumpa di hari bahagia
         const toastBox = document.getElementById('toastBox');
         const toastMsg = document.getElementById('toastMsg');
 
-        // Base URL otomatis (apakah localhost atau https://wedding-maya-alwi.vercel.app)
+        // Base URL otomatis (gunakan domain live Vercel jika dibuka dari file lokal / localhost)
+        const LIVE_PRODUCTION_URL = 'https://wedding-maya-alwi.vercel.app';
         function getBaseUrl() {
             // Jika ada query param ?base= bisa override
             const params = new URLSearchParams(window.location.search);
             if (params.get('base')) return params.get('base').replace(/\/+$/, '');
+
+            // Jika dibuka dari file:// atau localhost/127.0.0.1, gunakan URL online Vercel agar preview foto WA muncul
+            const proto = window.location.protocol;
+            const host = window.location.hostname;
+            if (proto === 'file:' || !host || host === 'localhost' || host === '127.0.0.1') {
+                return LIVE_PRODUCTION_URL;
+            }
             
             // Default base url halaman utama
             const origin = window.location.origin;
