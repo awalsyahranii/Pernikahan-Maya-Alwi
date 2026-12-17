@@ -272,7 +272,7 @@ body {
     left: -40px;
     right: -40px;
     bottom: -40px;
-    background-image: url('assets/foto/animasi-1-cover-adat.png');
+    background-image: url('assets/foto/foto-sampul-hero.jpg');
     background-size: cover;
     background-position: center;
     filter: blur(30px) brightness(0.85) saturate(1.25);
@@ -479,7 +479,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 38%;
+    object-position: center center;
     transition: transform 0.5s ease;
 }
 
@@ -530,7 +530,7 @@ body {
     left: -20px;
     right: -20px;
     bottom: -20px;
-    background-image: url('assets/foto/animasi-1-cover-adat.png');
+    background-image: url('assets/foto/foto-sampul-hero.jpg');
     background-size: cover;
     background-position: center bottom;
     filter: blur(20px) brightness(0.55) saturate(1.3);
@@ -730,7 +730,7 @@ body {
     width: 72%;
     height: 72%;
     object-fit: cover;
-    object-position: center 38%;
+    object-position: center 82%;
     z-index: 1;
     border-radius: 50%;
     box-shadow: 0 8px 24px rgba(7, 46, 41, 0.2);
@@ -1255,7 +1255,7 @@ body {
     width: 100%;
     height: 240px;
     object-fit: cover;
-    object-position: center 60%;
+    object-position: center 50%;
     display: block;
 }
 
@@ -2542,7 +2542,8 @@ body {
     width: 72%;
     height: 72%;
     object-fit: cover;
-    object-position: center 46%;
+    object-position: center 28%;
+    filter: brightness(0.92) contrast(1.03);
     border-radius: 50%;
     z-index: 1;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
