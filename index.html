@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="color-scheme" content="only light">
+    <meta name="supported-color-schemes" content="light">
+    <meta name="theme-color" content="#0f5c52">
+    <meta name="msapplication-navbutton-color" content="#0f5c52">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>The Wedding of Maya &amp; Alwi</title>
+
+    <!-- Meta SEO & Open Graph (WhatsApp, Facebook, Telegram, Twitter Preview) -->
+    <meta name="description"
+        content="Walimatul 'Ursy Sitti Sumayya, S.Hum &amp; Muh Alwi Julianto, S.Kom - Minggu, 3 Januari 2027. Buka undangan digital kami di sini.">
+    
+    <!-- Open Graph Meta Tags (Wajib untuk Preview WhatsApp & Media Sosial) -->
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Maya &amp; Alwi - wedding-maya-alwi.vercel.app">
+    <meta property="og:description" content="The Wedding Of Maya &amp; Alwi">
+    <meta property="og:url" content="https://wedding-maya-alwi.vercel.app/">
+    <meta property="og:site_name" content="wedding-maya-alwi.vercel.app">
+    <meta property="og:image" content="https://wedding-maya-alwi.vercel.app/assets/images/og-preview.jpg">
+    <meta property="og:image:secure_url" content="https://wedding-maya-alwi.vercel.app/assets/images/og-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1068">
+    <meta property="og:image:height" content="1600">
+    <meta property="og:image:alt" content="Maya &amp; Alwi">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Maya &amp; Alwi - wedding-maya-alwi.vercel.app">
+    <meta name="twitter:description" content="The Wedding Of Maya &amp; Alwi">
+    <meta name="twitter:image" content="https://wedding-maya-alwi.vercel.app/assets/images/og-preview.jpg">
+
+    <!-- Fallback Link Thumbnail -->
+    <link rel="image_src" href="https://wedding-maya-alwi.vercel.app/assets/images/og-preview.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body-root">
+
+    <!-- Wadah Efek Daun Berguguran -->
+    <div id="leaves-container" class="leaves-container" aria-hidden="true"></div>
+
+    <!-- Audio Player Latar Belakang -->
+    <audio id="bg-music" loop preload="auto" src="assets/audio/Payung-Teduh-Akad.mp3">
+        <source src="assets/audio/Payung-Teduh-Akad.mp3" type="audio/mpeg">
+        <source src="assets/audio/Payung-Teduh-Akad.m4a" type="audio/mp4">
+    </audio>
+
+    <!-- Toast Notification (Notifikasi Salin Teks) -->
+    <div id="toast" class="toast-notification">Teks berhasil disalin ke clipboard!</div>
+
+    <!-- =========================================
+         1. COVER / HALAMAN PEMBUKA FULLSCREEN
+         ========================================= -->
+    <div class="cover-container" id="cover-page">
+        <!-- Blurred Photo Background & Soft Overlay -->
+        <div class="cover-bg-blur"></div>
+        <div class="cover-bg-overlay"></div>
+
+        <!-- 4 Ornamen Bunga Sudut (Atas Kiri & Kanan, Bawah Kiri & Kanan) -->
+        <img src="assets/images/bungakiri.png" alt="Ornamen Bunga Kiri Atas" class="cover-corner-flower top-left">
+        <img src="assets/images/bungakiri.png" alt="Ornamen Bunga Kanan Atas" class="cover-corner-flower top-right">
+        <img src="assets/images/bungakiri.png" alt="Ornamen Bunga Kiri Bawah" class="cover-corner-flower bottom-left">
+        <img src="assets/images/bungakiri.png" alt="Ornamen Bunga Kanan Bawah" class="cover-corner-flower bottom-right">
+
+        <!-- Konten Cover -->
+        <div class="cover-content">
+            <!-- 1. Header & Nama di Atas -->
+            <div class="cover-header-group">
+                <span class="cover-tagline">THE WEDDING OF</span>
+                <h1 class="cover-title-name" id="cover-couple-name">Maya &amp; Alwi</h1>
+            </div>
+
+            <!-- 2. Foto di Tengah dengan Arched Luxury Frame, Gold Border & Dekorasi Bunga -->
+            <div class="cover-photo-container">
+                <div class="cover-photo-glow"></div>
+                <div class="cover-photo-box">
+                    <div class="cover-photo-frame-wrap">
+                        <img src="assets/foto/animasi-1-cover-adat.png" alt="Ilustrasi Pernikahan Maya &amp; Alwi" class="cover-photo">
+                        <div class="cover-photo-border-ring"></div>
+                    </div>
+                    <!-- Dekorasi Bunga Presisi di Tepi Bingkai Foto (Kanan & Kiri Bawah) -->
+                    <img src="assets/images/bungakiri.png" alt="Dekorasi Bunga Tepi Kiri Bawah"
+                        class="cover-frame-flower flower-bottom-left">
+                    <img src="assets/images/bungakiri.png" alt="Dekorasi Bunga Tepi Kanan Bawah"
+                        class="cover-frame-flower flower-bottom-right">
+                </div>
+            </div>
+
+            <!-- 3. Blurred Photo Glassmorphism Guest Card Box -->
+            <div class="guest-card-box">
+                <div class="guest-card-bg-blur"></div>
+                <div class="guest-card-content">
+                    <p class="greeting-title">Kepada Yth.</p>
+                    <p class="greeting-subtitle">Bapak/Ibu/Saudara/i</p>
+                    <h2 class="guest-name" id="guestName">Tamu Undangan</h2>
+                    <p class="guest-location">Di Tempat</p>
+                </div>
+            </div>
+
+            <!-- 4. Tombol Buka Undangan Modern Pulse -->
+            <button class="btn-open" id="btn-open-invite" aria-label="Buka Undangan">
+                <span class="btn-open-icon"><i class="fa-solid fa-envelope-open-text"></i></span>
+                <span class="btn-open-text">Buka Undangan</span>
+                <span class="btn-open-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- =========================================
+         MAIN CONTENT WRAPPER
+         ========================================= -->
+    <main class="main-wrapper" id="mainContent">
+
+        <!-- =========================================
+             2. HERO SECTION / HOMEPAGE
+             ========================================= -->
+        <section class="hero-section" id="home">
+            <img src="assets/images/bungakiri.png" alt="Ornamen Kiri Atas" class="corner-flower-top left-corner">
+            <img src="assets/images/bungakiri.png" alt="Ornamen Kanan Atas" class="corner-flower-top right-corner">
+
+            <div class="hero-inner">
+                <span class="hero-pill-badge fade-in">Save The Date</span>
+                <h3 class="wedding-subtitle fade-in">Undangan Pernikahan</h3>
+
+                <div class="hero-img-container fade-in">
+                    <img src="assets/foto/animasi-4-hero-berdiri.png" alt="Ilustrasi Pernikahan Maya &amp; Alwi" class="hero-photo">
+                    <img src="assets/images/bulatbunga1.png" alt="Bingkai Bunga" class="hero-frame">
+                </div>
+
+                <h1 class="couple-name fade-in" id="hero-couple-name">Maya &amp; Alwi</h1>
+                <p class="wedding-date fade-in" id="hero-date-range">Minggu, 03 Januari 2027</p>
+
+                <!-- Countdown Timer Realtime -->
+                <div class="countdown-wrapper fade-in">
+                    <div class="countdown-title">Hitung Mundur Menuju Hari Bahagia</div>
+                    <div class="countdown-container" id="countdown">
+                        <div class="countdown-box">
+                            <span class="count-number" id="hari">00</span>
+                            <span class="count-label">Hari</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="count-number" id="jam">00</span>
+                            <span class="count-label">Jam</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="count-number" id="menit">00</span>
+                            <span class="count-label">Menit</span>
+                        </div>
+                        <div class="countdown-box">
+                            <span class="count-number" id="detik">00</span>
+                            <span class="count-label">Detik</span>
+                        </div>
+                    </div>
+                    <p id="countdown-status" class="countdown-status"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             3. SECTION DO'A & AYAT SUCI (QUOTE)
+             ========================================= -->
+        <section class="verse-section" id="doa">
+            <div class="verse-container fade-in">
+                <div class="verse-card">
+                    <!-- Ornamen Garland Atas -->
+                    <div class="verse-ornament-wrapper">
+                        <img src="assets/images/bungatengah.png" alt="Ornamen Bunga" class="verse-ornament">
+                    </div>
+
+                    <!-- Kaligrafi Bismillah -->
+                    <div class="verse-bismillah" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+
+                    <!-- Ikon Quote -->
+                    <div class="quote-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+
+                    <!-- Teks Ayat Suci Arab -->
+                    <p class="verse-arabic" id="quote-arabic" dir="rtl">
+                        وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةً ۗاِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّقَوْمٍ يَّتَفَكَّرُوْنَ
+                    </p>
+
+                    <!-- Terjemahan Ayat Suci -->
+                    <blockquote class="verse-text" id="quote-text">
+                        "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari
+                        jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di
+                        antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat
+                        tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."
+                    </blockquote>
+
+                    <!-- Pemisah Garis Ornamen -->
+                    <div class="verse-divider">
+                        <span class="line"></span>
+                        <i class="fa-solid fa-heart"></i>
+                        <span class="line"></span>
+                    </div>
+
+                    <!-- Badge Surah -->
+                    <div class="verse-badge" id="quote-source">
+                        <i class="fa-solid fa-book-quran"></i> QS. Ar-Rum : 21
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             4. SECTION MEMPELAI (THE BRIDE & GROOM)
+             ========================================= -->
+        <section class="couple-section" id="mempelai">
+            <div class="couple-card-unified fade-in">
+                <!-- Ornamen Sudut Kartu -->
+                <img src="assets/images/bungakiri.png" alt="Ornamen Sudut" class="card-corner-ornament top-left">
+                <img src="assets/images/bungakiri.png" alt="Ornamen Sudut" class="card-corner-ornament top-right">
+                <img src="assets/images/bungakiri.png" alt="Ornamen Sudut" class="card-corner-ornament bottom-left">
+                <img src="assets/images/bungakiri.png" alt="Ornamen Sudut" class="card-corner-ornament bottom-right">
+
+                <!-- Header Salam & Sambutan -->
+                <div class="couple-header-content">
+                    <img src="assets/images/bungatengah.png" alt="Rangkaian Bunga" class="card-header-garland">
+                    <span class="section-tagline">THE BRIDE &amp; THE GROOM</span>
+                    <h2 class="script-title salam-title">Assalamu'alaikum Wr. Wb.</h2>
+                    <div class="couple-divider">
+                        <span class="line"></span>
+                        <i class="fa-solid fa-heart"></i>
+                        <span class="line"></span>
+                    </div>
+                    <p class="intro-text">
+                        Maha Suci Allah SWT yang telah menciptakan makhluk-Nya berpasang-pasangan. Tanpa mengurangi rasa
+                        hormat, kami mengundang Bapak/Ibu/Saudara/i serta kerabat sekalian untuk menghadiri acara
+                        pernikahan kami:
+                    </p>
+                </div>
+
+                <!-- Profil Mempelai Wanita -->
+                <div class="profile-block">
+                    <div class="profile-img-container">
+                        <img src="assets/foto/foto%20wanita.jpeg" alt="Foto Sitti Sumayya, S.Hum" class="profile-img" id="bride-img">
+                        <img src="assets/images/bulatbunga1.png" alt="Bingkai Bunga" class="flower-frame">
+                    </div>
+                    <span class="couple-badge">Mempelai Wanita</span>
+                    <h3 class="script-title name-title" id="bride-name">Sitti Sumayya, S.Hum</h3>
+                    <div class="parents-box">
+                        <p class="parents-text" id="bride-parents">
+                            Anak Kedua dari<br><span class="parents-names">Bapak Muhammad Edy Amin &amp; Ibu Nety</span>
+                        </p>
+                    </div>
+                    <a href="https://www.instagram.com/mayavine_/" target="_blank" rel="noopener noreferrer"
+                        class="btn-instagram" aria-label="Instagram Sitti Sumayya">
+                        <i class="fa-brands fa-instagram"></i> @mayavine_
+                    </a>
+                </div>
+
+                <!-- Simbol Penghubung Cinta & -->
+                <div class="ampersand-divider">
+                    <span class="ampersand-line"></span>
+                    <div class="ampersand-circle">
+                        <span>&amp;</span>
+                    </div>
+                    <span class="ampersand-line"></span>
+                </div>
+
+                <!-- Profil Mempelai Pria -->
+                <div class="profile-block">
+                    <div class="profile-img-container">
+                        <img src="assets/foto/foto%20pria.jpeg" alt="Foto Muh Alwi Julianto, S.Kom" class="profile-img"
+                            id="groom-img">
+                        <img src="assets/images/bulatbunga1.png" alt="Bingkai Bunga" class="flower-frame">
+                    </div>
+                    <span class="couple-badge">Mempelai Pria</span>
+                    <h3 class="script-title name-title" id="groom-name">Muh Alwi Julianto, S.Kom</h3>
+                    <div class="parents-box">
+                        <p class="parents-text" id="groom-parents">
+                            Anak Pertama dari<br><span class="parents-names">Bapak Iwan Yudiando &amp; Ibu Almh. Sri Wahyuni</span>
+                        </p>
+                    </div>
+                    <a href="https://www.instagram.com/moehammadalwij/" target="_blank" rel="noopener noreferrer"
+                        class="btn-instagram" aria-label="Instagram Muh Alwi Julianto">
+                        <i class="fa-brands fa-instagram"></i> @moehammadalwij
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             5. SECTION DETAIL ACARA & LOKASI
+             ========================================= -->
+        <section class="event-section" id="acara">
+            <div class="event-header-container fade-in">
+                <span class="event-badge"><i class="fa-regular fa-calendar-check"></i> WEDDING EVENTS</span>
+                <h2 class="script-title section-title-light">Waktu &amp; Tempat Acara</h2>
+                <p class="event-subtitle">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan
+                    acara pernikahan pada:</p>
+            </div>
+
+            <!-- Banner Foto Acara -->
+            <div class="event-photo-container fade-in">
+                <img src="assets/foto/animasi-5-acara-sinematik.png" alt="Ilustrasi Pernikahan Maya &amp; Alwi" class="event-photo">
+            </div>
+
+            <!-- Kartu Akad Nikah -->
+            <div class="event-card-box fade-in">
+                <div class="event-icon-circle">
+                    <i class="fa-solid fa-ring"></i>
+                </div>
+                <h3 class="script-title event-card-title">Akad Nikah</h3>
+
+                <div class="event-info-item">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <span id="akad-date">Minggu, 3 Januari 2027</span>
+                </div>
+
+                <div class="event-info-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span id="akad-time">Pukul 10:00 WITA</span>
+                </div>
+
+                <div class="event-info-item location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p id="akad-location">
+                        <strong>Gedung LL Center:</strong><br>
+                        Jl. Tamangapa Raya, Kota Makassar, Sulawesi Selatan
+                    </p>
+                </div>
+
+                <!-- Google Maps Embed Akad -->
+                <div class="event-map-container">
+                    <iframe id="akad-map-iframe"
+                        src="https://maps.google.com/maps?q=Gedung+LL+Center,+Jl.+Tamangapa+Raya,+Makassar&amp;hl=id&amp;z=16&amp;output=embed"
+                        width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin" title="Lokasi Akad Nikah">
+                    </iframe>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Gedung+LL+Center,+Jl.+Tamangapa+Raya,+Makassar" target="_blank" rel="noopener noreferrer"
+                    class="btn-action btn-map" id="btn-open-maps-akad">
+                    <i class="fa-solid fa-map-location-dot"></i> Buka Peta Lokasi Akad
+                </a>
+            </div>
+
+            <div class="event-section-divider fade-in">
+                <span></span>
+                <i class="fa-solid fa-heart"></i>
+                <span></span>
+            </div>
+
+            <!-- Kartu Resepsi -->
+            <div class="event-card-box fade-in">
+                <div class="event-icon-circle">
+                    <i class="fa-solid fa-champagne-glasses"></i>
+                </div>
+                <h3 class="script-title event-card-title">Resepsi</h3>
+
+                <div class="event-info-item">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <span id="resepsi-date">Minggu, 3 Januari 2027</span>
+                </div>
+
+                <div class="event-info-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span id="resepsi-time">Pukul 11:30 WITA - Selesai</span>
+                </div>
+
+                <div class="event-info-item location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p id="resepsi-location">
+                        <strong>Gedung LL Center:</strong><br>
+                        Jl. Tamangapa Raya, Kota Makassar, Sulawesi Selatan
+                    </p>
+                </div>
+
+                <!-- Google Maps Embed Resepsi -->
+                <div class="event-map-container">
+                    <iframe id="google-map-iframe"
+                        src="https://maps.google.com/maps?q=Gedung+LL+Center,+Jl.+Tamangapa+Raya,+Makassar&amp;hl=id&amp;z=16&amp;output=embed"
+                        width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin" title="Lokasi Resepsi Pernikahan">
+                    </iframe>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Gedung+LL+Center,+Jl.+Tamangapa+Raya,+Makassar" target="_blank" rel="noopener noreferrer"
+                    class="btn-action btn-map" id="btn-open-maps">
+                    <i class="fa-solid fa-map-location-dot"></i> Buka Peta Lokasi Resepsi
+                </a>
+            </div>
+        </section>
+
+        <!-- =========================================
+             6. SECTION OUR LOVE STORY
+             ========================================= -->
+        <section class="story-section" id="story">
+            <div class="story-title-wrapper fade-in">
+                <h2 class="story-bg-text">JOURNEY</h2>
+                <span class="script-title story-script-title">Our Love Story</span>
+            </div>
+
+            <div class="story-timeline">
+                <!-- Milestone 1 -->
+                <div class="story-item fade-in">
+                    <div class="story-node">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-card-header">
+                            <span class="story-badge">2025</span>
+                            <span class="story-chapter">Chapter 01</span>
+                        </div>
+                        <h3 class="story-heading">PERKENALAN</h3>
+                        <div class="story-divider"></div>
+                        <p class="story-desc">
+                            Di penghujung Oktober, semesta mempertemukan dua nama melalui sebuah ruang pertemanan. Berawal
+                            dari sapaan sederhana, tanpa pernah tahu bahwa seseorang yang semula asing kelak menjadi
+                            bagian terpenting dalam cerita kehidupan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Milestone 2 -->
+                <div class="story-item fade-in">
+                    <div class="story-node">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-card-header">
+                            <span class="story-badge">2025</span>
+                            <span class="story-chapter">Chapter 02</span>
+                        </div>
+                        <h3 class="story-heading">MENJALIN HUBUNGAN</h3>
+                        <div class="story-divider"></div>
+                        <p class="story-desc">
+                            Awal November, Alwi datang membawa kesungguhan, sementara Maya masih menyimpan keraguan.
+                            Namun, dengan sabar Alwi menetap, perlahan menyembuhkan luka yang belum sempat sembuh,
+                            hingga Maya kembali percaya bahwa kehadiran tak selalu berakhir dengan kehilangan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Milestone 3 -->
+                <div class="story-item fade-in">
+                    <div class="story-node">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-card-header">
+                            <span class="story-badge">2026</span>
+                            <span class="story-chapter">Chapter 03</span>
+                        </div>
+                        <h3 class="story-heading">LAMARAN</h3>
+                        <div class="story-divider"></div>
+                        <p class="story-desc">
+                            Ada janji yang tidak cukup hanya diucapkan, sebab ia membutuhkan keberanian untuk dibuktikan.
+                            Dan Alwi memilih untuk datang, menepati setiap kata yang pernah ia sampaikan kepada Maya. Di
+                            hadapan keluarga besar, dengan segala kerendahan hati dan kesungguhan, ia menyatakan niat
+                            untuk meminang perempuan yang ingin ia jadikan teman perjalanan seumur hidupnya. Hari itu
+                            bukan sekadar tentang sebuah lamaran, melainkan tentang dua hati yang akhirnya menemukan
+                            arah, serta dua keluarga yang mulai merangkai doa dalam satu tujuan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Milestone 4 -->
+                <div class="story-item fade-in">
+                    <div class="story-node">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-card-header">
+                            <span class="story-badge">2027</span>
+                            <span class="story-chapter">Chapter 04</span>
+                        </div>
+                        <h3 class="story-heading">PERNIKAHAN</h3>
+                        <div class="story-divider"></div>
+                        <p class="story-desc">
+                            Dari dua insan yang dahulu dipertemukan tanpa rencana, kini dipersatukan dalam satu doa dan
+                            janji suci. Sebab pada akhirnya, Alwi dan Maya bukan hanya menemukan cinta, melainkan
+                            menemukan rumah untuk pulang, berteduh, dan menua bersama.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             7. SECTION WEDDING GIFT / AMPLOP DIGITAL
+             ========================================= -->
+        <section class="gallery-gift-section" id="hadiah-section">
+            <div class="gift-wrapper fade-in" id="hadiah">
+                <div class="gift-icon-badge">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <h2 class="script-title">Amplop Digital</h2>
+                <p class="gift-text">
+                    Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika memberi adalah ungkapan tanda
+                    kasih, Anda dapat memberikan kado dan tanda kasih secara cashless melalui:
+                </p>
+
+                <!-- Kotak Kartu Rekening (Langsung Tampil) -->
+                <div class="gift-cards-container" id="gift-cards">
+
+                    <!-- Kartu ATM Bank BNI Digital -->
+                    <div class="atm-card-wrapper">
+                        <img src="assets/images/bni-card.svg" alt="Kartu ATM BNI Muh Alwi Julianto"
+                            class="atm-card-img">
+
+                        <div class="atm-card-actions">
+                            <div class="atm-info-badge">
+                                <span class="atm-bank-name"><i class="fa-solid fa-building-columns"></i> Bank
+                                    BNI</span>
+                                <span class="atm-acc-num" id="rek-bni">1209138924</span>
+                            </div>
+                            <button class="btn-copy btn-copy-card" onclick="copyText('rek-bni', this)"
+                                aria-label="Salin Rekening BNI">
+                                <i class="fa-regular fa-copy"></i> Salin No. Rekening
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             9. SECTION RSVP & BUKU UCAPAN (BEST WISHES)
+             ========================================= -->
+        <section class="wishes-section" id="ucapan">
+            <div class="wishes-title-wrapper fade-in">
+                <h2 class="wishes-bg-text">RSVP &amp; WISHES</h2>
+                <span class="script-title wishes-script-title">Ucapan &amp; Doa</span>
+            </div>
+            <p class="wishes-subtitle fade-in">Berikan doa restu dan konfirmasi kehadiran Anda untuk kedua mempelai</p>
+
+            <div class="wishes-container fade-in">
+                <!-- Form RSVP & Kirim Ucapan -->
+                <form class="wishes-form" id="wishes-form">
+                    <div class="form-group">
+                        <label for="wishes-name"><i class="fa-regular fa-user"></i> Nama Lengkap</label>
+                        <input type="text" id="wishes-name" placeholder="Tuliskan nama Anda..." required
+                            autocomplete="name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label for="wishes-attendance"><i class="fa-regular fa-circle-check"></i> Konfirmasi
+                                Kehadiran</label>
+                            <div class="select-wrapper">
+                                <select id="wishes-attendance" required>
+                                    <option value="Hadir" selected>✓ Hadir</option>
+                                    <option value="Ragu-ragu">? Masih Ragu-ragu</option>
+                                    <option value="Tidak Hadir">✗ Maaf, Tidak Bisa Hadir</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group half">
+                            <label for="wishes-guest-count"><i class="fa-solid fa-users"></i> Jumlah Tamu</label>
+                            <div class="select-wrapper">
+                                <select id="wishes-guest-count">
+                                    <option value="1 Orang" selected>1 Orang</option>
+                                    <option value="2 Orang">2 Orang</option>
+                                    <option value="3 Orang">3 Orang</option>
+                                    <option value="4+ Orang">4+ Orang (Rombongan)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="wishes-message"><i class="fa-regular fa-comment-dots"></i> Ucapan &amp; Doa
+                            Restu</label>
+                        <textarea id="wishes-message" rows="3"
+                            placeholder="Tuliskan ucapan dan doa terbaik Anda untuk Maya &amp; Alwi..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-send-wish" id="btn-submit-wish">
+                        <i class="fa-solid fa-paper-plane"></i> Kirim Ucapan &amp; RSVP
+                    </button>
+                </form>
+
+                <!-- Counter Header Bar -->
+                <div class="wishes-header-bar">
+                    <div class="wishes-count">
+                        <i class="fa-solid fa-comments"></i> <span id="wishes-total-count">0</span> Ucapan &amp; Doa
+                        Masuk
+                    </div>
+                </div>
+
+                <!-- List Daftar Ucapan yang Masuk -->
+                <div class="wishes-list" id="wishes-list" role="feed" aria-label="Daftar Ucapan Tamu">
+                    <!-- Dirender secara dinamis oleh JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             10. SECTION CLOSING / PENUTUP
+             ========================================= -->
+        <section class="closing-section">
+            <div class="closing-img-container fade-in">
+                <img src="assets/foto/animasi-6-penutup-romantis.png" alt="Foto Penutup Maya &amp; Alwi" class="closing-photo">
+                <img src="assets/images/bulatbunga1.png" alt="Bingkai Bunga Penutup" class="closing-frame">
+            </div>
+
+            <div class="closing-quote-box fade-in">
+                <span class="closing-quote-badge">
+                    <i class="fa-solid fa-quote-left"></i> Quote
+                </span>
+                <blockquote class="closing-quote-text">
+                    "Barangkali, kita tidak pernah benar-benar mencari siapa-siapa. Sebab Tuhan telah lebih dahulu menuliskan, kepada siapa hati ini akan berlabuh."
+                </blockquote>
+                <div class="closing-quote-divider">
+                    <span></span>
+                    <i class="fa-solid fa-heart"></i>
+                    <span></span>
+                </div>
+            </div>
+
+            <p class="closing-text fade-in">
+                Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan
+                memberikan doa restu. Atas kehadiran serta doa tulusnya, kami mengucapkan terima kasih yang tak
+                terhingga.
+            </p>
+
+            <p class="closing-salam fade-in">Wassalamu'alaikum Wr. Wb.</p>
+            <h2 class="script-title fade-in closing-couple-name" id="closing-couple-name">Maya &amp; Alwi</h2>
+
+            <div class="closing-footer-note">
+                <p>Designed with love for our special day by KisahSAH</p>
+            </div>
+
+            <img src="assets/images/bungakiri.png" alt="Ornamen Bunga Kiri" class="corner-flower left-corner">
+            <img src="assets/images/bungakiri.png" alt="Ornamen Bunga Kanan" class="corner-flower right-corner">
+        </section>
+
+    </main>
+
+    <!-- =========================================
+         11. FLOATING NAVIGATION DOCK
+         ========================================= -->
+    <nav class="floating-menu" id="floatingMenu" style="display: none;" aria-label="Menu Navigasi Undangan">
+        <ul>
+            <li><a href="#home" title="Home" class="nav-link active"><i class="fa-solid fa-house"></i></a></li>
+            <li><a href="#doa" title="Doa & Kutipan" class="nav-link"><i class="fa-solid fa-book-open"></i></a></li>
+            <li><a href="#mempelai" title="Mempelai" class="nav-link"><i class="fa-solid fa-heart"></i></a></li>
+            <li><a href="#acara" title="Acara" class="nav-link"><i class="fa-solid fa-calendar-days"></i></a></li>
+            <li><a href="#story" title="Love Story" class="nav-link"><i class="fa-solid fa-timeline"></i></a></li>
+            <li><a href="#hadiah" title="Amplop Digital" class="nav-link"><i class="fa-solid fa-gift"></i></a></li>
+            <li><a href="#ucapan" title="Buku Tamu" class="nav-link"><i class="fa-solid fa-comments"></i></a></li>
+        </ul>
+    </nav>
+
+    <!-- =========================================
+         12. FLOATING MUSIC PLAYER BUTTON
+         ========================================= -->
+    <button class="music-btn" id="musicBtn" style="display: none;" aria-label="Kontrol Musik">
+        <i class="fa-solid fa-volume-high" id="music-icon"></i>
+    </button>
+
+    <!-- JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
